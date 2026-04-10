@@ -84,8 +84,4 @@ docker-compose up --build
 
 ---
 
-## 👤 Author
 
-**Rahul Gupta**  
-B.Tech Metallurgy & Materials Engineering — VNIT Nagpur  
-GitHub: [@rahulop17](https://github.com/rahulop17)
